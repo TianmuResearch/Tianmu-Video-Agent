@@ -1,10 +1,10 @@
-# TianMu Video Agent
+# Tianmu Video Agent
 
 English · [简体中文](README.zh-CN.md)
 
 [Technical Report](https://arxiv.org/abs/2612.10308) · [Hugging Face](https://huggingface.co/TianmuResearch/Tianmu-Video-LTX-2-5)
 
-Turn a product photo and a brief into a short, shoppable video. Plan shots in a conversation, inspect the first frame, then generate the whole video or build it one shot at a time. The agent can also analyze a reference video and reuse unaffected shots when you request an edit. The production strategies are described in [section 3 of the TianMu-Video technical report](https://arxiv.org/html/2612.10308v1#S3).
+Turn a product photo and a brief into a short, shoppable video. Plan shots in a conversation, inspect the first frame, then generate the whole video or build it one shot at a time. The agent can also analyze a reference video and reuse unaffected shots when you request an edit. The production strategies are described in [section 3 of the Tianmu-Video technical report](https://arxiv.org/html/2612.10308v1#S3).
 
 ## Demos
 
@@ -50,7 +50,7 @@ The script library offers [English previews](.pi/references/scripts) and [Chines
 
 Native multi-shot production uses `generate_video` with a product frame, timing, aspect ratio and any audio or indexed references supported by the backend. For shot-by-shot production, `execute_workflow` connects image, video, speech and editing nodes. Supply earlier node outputs in `reuse` to rerun only the changed part of a workflow.
 
-Video adapters include self-hosted TianMu, LTX, OpenRouter, Seedance and Vidu-compatible services. Set `TIANMU_MEDIA_GEN_URL` and `TIANMU_MEDIA_GEN_MODEL` for a TianMu deployment. For shared storage, configure `TIANMU_REMOTE_MEDIA_ROOT` and `TIANMU_LOCAL_MEDIA_ROOT`. A Vidu-compatible deployment requires a base URL, model and credentials. Speech can use Moss or a compatible self-hosted endpoint. The bundled music and sound effects are synthetic.
+Video adapters include self-hosted Tianmu, LTX, OpenRouter, Seedance and Vidu-compatible services. Set `TIANMU_MEDIA_GEN_URL` and `TIANMU_MEDIA_GEN_MODEL` for a Tianmu deployment. For shared storage, configure `TIANMU_REMOTE_MEDIA_ROOT` and `TIANMU_LOCAL_MEDIA_ROOT`. A Vidu-compatible deployment requires a base URL, model and credentials. Speech can use Moss or a compatible self-hosted endpoint. The bundled music and sound effects are synthetic.
 
 This repository contains the agent and its production tools. The H3, LTX, planner and judge checkpoints used in the report, its training data and hosted services are separate dependencies.
 
@@ -75,4 +75,4 @@ docker run --rm -p 127.0.0.1:8787:8787 --env-file .env -v tianmu-data:/app/data 
 
 ## License
 
-TianMu Video Agent is licensed under the [Apache License, Version 2.0](LICENSE).
+Tianmu Video Agent is licensed under the [Apache License, Version 2.0](LICENSE).

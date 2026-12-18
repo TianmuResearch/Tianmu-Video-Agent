@@ -1,10 +1,10 @@
-# TianMu-Video-Agent
+# Tianmu-Video-Agent
 
 [English](README.md) · 简体中文
 
 [Technical Report](https://arxiv.org/abs/2612.10308) · [Hugging Face](https://huggingface.co/TianmuResearch/Tianmu-Video-LTX-2-5)
 
-面向电商短视频制作的多轮 Agent。前端提供聊天、商品图和参考视频上传、可编辑智能体、剧本库、工作流进度和成片预览。服务端使用 pi Agent SDK 编排技能、模型和媒体工具。[TianMu-Video 技术报告，第 3 节](https://arxiv.org/html/2612.10308v1#S3)
+面向电商短视频制作的多轮 Agent。前端提供聊天、商品图和参考视频上传、可编辑智能体、剧本库、工作流进度和成片预览。服务端使用 pi Agent SDK 编排技能、模型和媒体工具。[Tianmu-Video 技术报告，第 3 节](https://arxiv.org/html/2612.10308v1#S3)
 
 ## 操作演示
 
@@ -36,7 +36,7 @@ npm start
 
 ## 视频后端
 
-原始视频适配器支持 TianMu 音驱与多参考帧、LTX、OpenRouter、Seedance 和 Vidu。选择后端时同时检查对应的模型与凭据。自部署 TianMu 入口需显式设置 `TIANMU_MEDIA_GEN_URL` 和模型名，服务返回视频数据或可下载 URL；使用共享盘时可用 `TIANMU_REMOTE_MEDIA_ROOT` 和 `TIANMU_LOCAL_MEDIA_ROOT` 映射挂载目录。Vidu 兼容部署需配置 `TIANMU_VIDU_BASE_URL`、`TIANMU_VIDU_MODEL` 和密钥。语音可用 Moss 开放服务或自部署端点。示范音效与节拍为合成替代素材。
+原始视频适配器支持 Tianmu 音驱与多参考帧、LTX、OpenRouter、Seedance 和 Vidu。选择后端时同时检查对应的模型与凭据。自部署 Tianmu 入口需显式设置 `TIANMU_MEDIA_GEN_URL` 和模型名，服务返回视频数据或可下载 URL；使用共享盘时可用 `TIANMU_REMOTE_MEDIA_ROOT` 和 `TIANMU_LOCAL_MEDIA_ROOT` 映射挂载目录。Vidu 兼容部署需配置 `TIANMU_VIDU_BASE_URL`、`TIANMU_VIDU_MODEL` 和密钥。语音可用 Moss 开放服务或自部署端点。示范音效与节拍为合成替代素材。
 
 本仓提供 Agent 和工具实现。报告所用的 H3、LTX、Planner 和 Judge 专用检查点、训练数据及线上服务需单独获得。仓内的参考视频分析工具用于拆解创作素材。
 
@@ -63,4 +63,4 @@ docker run --rm -p 127.0.0.1:8787:8787 --env-file .env -v tianmu-data:/app/data 
 
 ## 许可证
 
-TianMu Video Agent 采用 [Apache License 2.0](LICENSE)。
+Tianmu Video Agent 采用 [Apache License 2.0](LICENSE)。
