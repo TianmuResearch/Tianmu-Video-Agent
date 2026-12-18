@@ -2,13 +2,15 @@
 
 English · [简体中文](README.zh-CN.md)
 
+[Technical Report](https://arxiv.org/abs/2612.10308) · [Hugging Face](https://huggingface.co/TianmuResearch/Tianmu-Video-LTX-2-5)
+
 Turn a product photo and a brief into a short, shoppable video. Plan shots in a conversation, inspect the first frame, then generate the whole video or build it one shot at a time. The agent can also analyze a reference video and reuse unaffected shots when you request an edit. The production strategies are described in [section 3 of the TianMu-Video technical report](https://arxiv.org/html/2612.10308v1#S3).
 
 ## Demos
 
 | Single-pass generation | Multi-shot assembly |
 | :---: | :---: |
-| ![Single-pass generation](docs/assets/style-direct-45s.mp4) | ![Multi-shot assembly](docs/assets/style-multi-45s.mp4) |
+| <video controls width="480" src="https://github.com/user-attachments/assets/8abd1a4a-249d-4b60-91b7-587b17f4c0e9"></video> | <video controls width="480" src="https://github.com/user-attachments/assets/e7006937-e453-42f7-90f8-ebf7e43d68bf"></video> |
 | [View MP4](docs/assets/style-direct-45s.mp4) · 0:45 | [View MP4](docs/assets/style-multi-45s.mp4) · 0:45 |
 
 ## Quick start

@@ -2,13 +2,15 @@
 
 [English](README.md) · 简体中文
 
+[Technical Report](https://arxiv.org/abs/2612.10308) · [Hugging Face](https://huggingface.co/TianmuResearch/Tianmu-Video-LTX-2-5)
+
 面向电商短视频制作的多轮 Agent。前端提供聊天、商品图和参考视频上传、可编辑智能体、剧本库、工作流进度和成片预览。服务端使用 pi Agent SDK 编排技能、模型和媒体工具。[TianMu-Video 技术报告，第 3 节](https://arxiv.org/html/2612.10308v1#S3)
 
 ## 操作演示
 
 | 一次直出 | 分镜合成 |
 | :---: | :---: |
-| ![一次直出](docs/assets/style-direct-45s.mp4) | ![分镜合成](docs/assets/style-multi-45s.mp4) |
+| <video controls width="480" src="https://github.com/user-attachments/assets/8abd1a4a-249d-4b60-91b7-587b17f4c0e9"></video> | <video controls width="480" src="https://github.com/user-attachments/assets/e7006937-e453-42f7-90f8-ebf7e43d68bf"></video> |
 | [查看原片](docs/assets/style-direct-45s.mp4) · 0:45 | [查看原片](docs/assets/style-multi-45s.mp4) · 0:45 |
 
 ## 安装与启动
