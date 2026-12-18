@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+<defs>
+  <linearGradient id="wall" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#182729"/><stop offset="1" stop-color="#53685c"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#ffcf86" stop-opacity=".85"/><stop offset="1" stop-color="#f4b165" stop-opacity="0"/></radialGradient>
+  <linearGradient id="amber"><stop stop-color="#865139"/><stop offset=".4" stop-color="#dc9859"/><stop offset=".75" stop-color="#f6c286"/><stop offset="1" stop-color="#ab6840"/></linearGradient>
+  <linearGradient id="brass"><stop stop-color="#926948"/><stop offset=".45" stop-color="#edd496"/><stop offset="1" stop-color="#9b764e"/></linearGradient>
+  <clipPath id="shade"><path d="M194 463Q194 315 330 299Q466 315 466 463Z"/></clipPath>
+</defs>
+<rect width="720" height="900" fill="url(#wall)"/>
+<path d="M500 0h220v510H500z" fill="#263b3d"/><path d="M516 20h204v470H516z" fill="#779486"/>
+<path d="M517 312q70-55 135-27t68-23v228H517z" fill="#4c645e"/><path d="M600 0h15v503h-15z" fill="#334b46"/>
+<rect y="650" width="720" height="250" fill="#584939"/><path d="M0 713l720-27v117L0 844z" fill="#64523f"/>
+<ellipse cx="346" cy="643" rx="286" ry="189" fill="url(#light)"/>
+<path d="M333 468v145q0 22 18 25" stroke="url(#brass)" fill="none" stroke-width="15"/>
+<ellipse cx="334" cy="667" rx="93" ry="12" fill="#392f27" opacity=".5"/><path d="M257 650q8-29 77-30t76 30v8H257z" fill="url(#amber)"/>
+<circle cx="369" cy="644" r="8" fill="url(#brass)"/>
+<path d="M194 463Q194 315 330 299Q466 315 466 463Z" fill="url(#amber)"/>
+<g clip-path="url(#shade)" fill="none" stroke="#986640" stroke-width="3" opacity=".65">
+<path d="M321 297q-104 59-103 171m108-171q-74 59-75 171m78-171q-41 59-41 171m43-171v171m3-171q42 59 43 171m-39-171q76 59 77 171m-72-171q108 59 110 171"/></g>
+<ellipse cx="330" cy="463" rx="136" ry="17" fill="#996843"/><ellipse cx="330" cy="466" rx="126" ry="10" fill="#ffdc98"/>
+<path d="M408 690l79-32 85 25 82-15-55 59-91 12z" fill="#342f28" opacity=".5"/>
+<path d="M390 681l91-27 82 25 88-17-53 51-93 19z" fill="#b99767"/><path d="M390 676l91-27 81 25-59 51z" fill="#ecd8ac"/><path d="M562 674l89-17-54 51-94 17z" fill="#d6be91"/>
+</svg>

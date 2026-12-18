@@ -1,0 +1,23 @@
+{
+  "label": "AIGC智能体",
+  "skills": null,
+  "tools": [
+    "generate_video",
+    "generate_image",
+    "execute_workflow",
+    "analyze_video",
+    "download_media",
+    "media_edit",
+    "search_products",
+    "web_search",
+    "pick_script",
+    "list_capabilities",
+    "get_agent",
+    "update_agent",
+    "patch_agent_prompt",
+    "manage_installs",
+    "set_skill_tags",
+    "create_skill"
+  ],
+  "videoBackend": "tianmu-video"
+}

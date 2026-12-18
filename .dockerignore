@@ -1,0 +1,46 @@
+# 依赖与构建产物（镜像内重新安装/构建）
+node_modules
+**/node_modules
+server/dist
+web/dist
+**/*.tsbuildinfo
+
+# 密钥与本地配置（运行时通过环境变量注入，绝不入镜像）
+.env
+.env.*
+.npmrc
+
+# 租户运行时数据（走数据卷，不烤进镜像）
+data
+
+# 会话轨迹 / 蒸馏产物（运行时数据）
+.pi/sessions
+.pi/distill
+
+# media 里几乎都是运行时产物（775MB）——只保留共享素材 sfx + bgm
+media/*
+!media/sfx
+!media/bgm.mp3
+
+# 版本控制 / 工具 / 杂项
+.git
+.gitignore
+.claude
+*.log
+_render_*.html
+_render_*.webm
+npm-debug.log*
+
+# 根目录演示 HTML（非运行必需）
+blueberry.html
+peach.html
+test.html
+
+outputs
+.pi/batch
+.pi/cases
+.pi/fixtures
+.pi/shares
+.pi/skillhub-backup
+.pi/skillhub-online
+.pi/blobstore-manifest.json

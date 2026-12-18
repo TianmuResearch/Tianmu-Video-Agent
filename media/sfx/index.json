@@ -1,0 +1,316 @@
+{
+  "note": "本仓示例音效使用合成波形生成；可按文件名换成自己的素材。",
+  "categories": {
+    "transition": "转场：屏间切换/揭示",
+    "impact": "冲击：大字砸入/强调",
+    "ui": "UI/提示：叮/弹/点击/成功",
+    "counter": "计数/价格：数字滚动/掉价/收银",
+    "camera": "相机/科技：快门/对焦/扫描",
+    "food": "食品/液体：水滴/爆汁/咬/滋滋（食品带货）",
+    "sparkle": "氛围/闪光：闪/魔法/微光",
+    "rhythm": "卡点/节奏：鼓点/打响指/拍手",
+    "outro": "收尾/CTA：礼花/掌声/铃"
+  },
+  "sfx": [
+    {
+      "name": "whoosh",
+      "category": "transition",
+      "duration": 0.5,
+      "desc": "快转场 whoosh"
+    },
+    {
+      "name": "whoosh_soft",
+      "category": "transition",
+      "duration": 0.6,
+      "desc": "柔转场"
+    },
+    {
+      "name": "swipe",
+      "category": "transition",
+      "duration": 0.5,
+      "desc": "滑动切换"
+    },
+    {
+      "name": "riser",
+      "category": "transition",
+      "duration": 1.5,
+      "desc": "上升铺垫，接冲击"
+    },
+    {
+      "name": "downlifter",
+      "category": "transition",
+      "duration": 0.8,
+      "desc": "下降转出"
+    },
+    {
+      "name": "glitch",
+      "category": "transition",
+      "duration": 0.5,
+      "desc": "故障切换"
+    },
+    {
+      "name": "whoosh_out",
+      "category": "transition",
+      "duration": 0.6,
+      "desc": "收尾扫出"
+    },
+    {
+      "name": "slam",
+      "category": "impact",
+      "duration": 0.6,
+      "desc": "大字砸入，低频砸击"
+    },
+    {
+      "name": "boom",
+      "category": "impact",
+      "duration": 0.8,
+      "desc": "电影级低频 boom"
+    },
+    {
+      "name": "thud",
+      "category": "impact",
+      "duration": 0.5,
+      "desc": "闷响"
+    },
+    {
+      "name": "stamp",
+      "category": "impact",
+      "duration": 0.5,
+      "desc": "印章盖下"
+    },
+    {
+      "name": "punch",
+      "category": "impact",
+      "duration": 0.5,
+      "desc": "快冲击"
+    },
+    {
+      "name": "ding",
+      "category": "ui",
+      "duration": 0.6,
+      "desc": "正向提示叮"
+    },
+    {
+      "name": "pop",
+      "category": "ui",
+      "duration": 0.5,
+      "desc": "气泡弹出"
+    },
+    {
+      "name": "click",
+      "category": "ui",
+      "duration": 0.5,
+      "desc": "点击"
+    },
+    {
+      "name": "tick",
+      "category": "ui",
+      "duration": 0.5,
+      "desc": "单声嘀嗒"
+    },
+    {
+      "name": "beep",
+      "category": "ui",
+      "duration": 0.5,
+      "desc": "数字 beep"
+    },
+    {
+      "name": "success",
+      "category": "ui",
+      "duration": 1.0,
+      "desc": "成功确认旋律"
+    },
+    {
+      "name": "error",
+      "category": "ui",
+      "duration": 0.6,
+      "desc": "错误提示"
+    },
+    {
+      "name": "coin",
+      "category": "ui",
+      "duration": 0.6,
+      "desc": "金币收集"
+    },
+    {
+      "name": "notify",
+      "category": "ui",
+      "duration": 0.8,
+      "desc": "app 通知"
+    },
+    {
+      "name": "bell",
+      "category": "ui",
+      "duration": 0.6,
+      "desc": "服务铃"
+    },
+    {
+      "name": "count",
+      "category": "counter",
+      "duration": 0.8,
+      "desc": "计数嘀嗒"
+    },
+    {
+      "name": "odometer",
+      "category": "counter",
+      "duration": 0.8,
+      "desc": "数字翻滚"
+    },
+    {
+      "name": "cash",
+      "category": "counter",
+      "duration": 0.8,
+      "desc": "收银 cha-ching"
+    },
+    {
+      "name": "price_drop",
+      "category": "counter",
+      "duration": 0.6,
+      "desc": "掉价下滑哨"
+    },
+    {
+      "name": "shutter",
+      "category": "camera",
+      "duration": 0.5,
+      "desc": "相机快门"
+    },
+    {
+      "name": "focus",
+      "category": "camera",
+      "duration": 0.6,
+      "desc": "镜头对焦"
+    },
+    {
+      "name": "scan",
+      "category": "camera",
+      "duration": 0.8,
+      "desc": "科技扫描"
+    },
+    {
+      "name": "camera_beep",
+      "category": "camera",
+      "duration": 0.5,
+      "desc": "对焦双 beep"
+    },
+    {
+      "name": "drop",
+      "category": "food",
+      "duration": 0.5,
+      "desc": "水滴"
+    },
+    {
+      "name": "splash",
+      "category": "food",
+      "duration": 0.6,
+      "desc": "水花溅"
+    },
+    {
+      "name": "burst",
+      "category": "food",
+      "duration": 0.6,
+      "desc": "爆汁湿爆"
+    },
+    {
+      "name": "sizzle",
+      "category": "food",
+      "duration": 1.5,
+      "desc": "煎炸滋滋"
+    },
+    {
+      "name": "crunch",
+      "category": "food",
+      "duration": 0.6,
+      "desc": "咬脆响"
+    },
+    {
+      "name": "fizz",
+      "category": "food",
+      "duration": 1.2,
+      "desc": "气泡汽水"
+    },
+    {
+      "name": "pour",
+      "category": "food",
+      "duration": 1.5,
+      "desc": "倒液体"
+    },
+    {
+      "name": "bite",
+      "category": "food",
+      "duration": 0.5,
+      "desc": "咬一口"
+    },
+    {
+      "name": "sparkle",
+      "category": "sparkle",
+      "duration": 1.0,
+      "desc": "魔法闪粒"
+    },
+    {
+      "name": "shimmer",
+      "category": "sparkle",
+      "duration": 1.0,
+      "desc": "微光"
+    },
+    {
+      "name": "magic",
+      "category": "sparkle",
+      "duration": 0.8,
+      "desc": "魔杖"
+    },
+    {
+      "name": "shine",
+      "category": "sparkle",
+      "duration": 0.5,
+      "desc": "亮点叮"
+    },
+    {
+      "name": "twinkle",
+      "category": "sparkle",
+      "duration": 0.8,
+      "desc": "星光"
+    },
+    {
+      "name": "chime_up",
+      "category": "sparkle",
+      "duration": 0.8,
+      "desc": "上行三音揭示"
+    },
+    {
+      "name": "kick",
+      "category": "rhythm",
+      "duration": 0.5,
+      "desc": "底鼓"
+    },
+    {
+      "name": "snap",
+      "category": "rhythm",
+      "duration": 0.5,
+      "desc": "响指"
+    },
+    {
+      "name": "clap",
+      "category": "rhythm",
+      "duration": 0.5,
+      "desc": "单拍手"
+    },
+    {
+      "name": "beat_hit",
+      "category": "rhythm",
+      "duration": 0.5,
+      "desc": "节奏 stab"
+    },
+    {
+      "name": "tada",
+      "category": "outro",
+      "duration": 1.2,
+      "desc": "礼花 tada"
+    },
+    {
+      "name": "applause",
+      "category": "outro",
+      "duration": 1.5,
+      "desc": "掌声"
+    }
+  ]
+}

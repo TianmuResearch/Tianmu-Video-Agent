@@ -1,0 +1,22 @@
+{
+  "name": "tianmu-video-agent",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "视频生成 agent：pi SDK + OpenRouter Seedance，web 页面驱动 prompt 设计与音视频生成",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm -w server run dev",
+    "dev:web": "npm -w web run dev",
+    "build": "npm -w server run build && npm -w web run build",
+    "start": "npm -w server run start",
+    "demo": "npm -w server exec -- tsx scripts/run/demo.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

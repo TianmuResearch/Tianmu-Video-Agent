@@ -1,0 +1,194 @@
+{
+  "categories": [
+    {
+      "id": "1000",
+      "name": "Apparel and underwear",
+      "children": [
+        {
+          "id": "1001",
+          "name": "Womenswear"
+        },
+        {
+          "id": "1002",
+          "name": "Menswear"
+        },
+        {
+          "id": "1003",
+          "name": "Women’s shoes"
+        },
+        {
+          "id": "1004",
+          "name": "Men’s shoes"
+        },
+        {
+          "id": "1005",
+          "name": "Loungewear and underwear"
+        },
+        {
+          "id": "1006",
+          "name": "Wardrobe basics"
+        },
+        {
+          "id": "1007",
+          "name": "Bags"
+        },
+        {
+          "id": "1008",
+          "name": "Accessories"
+        },
+        {
+          "id": "1009",
+          "name": "Kidswear"
+        }
+      ]
+    },
+    {
+      "id": "2000",
+      "name": "Beauty and personal care",
+      "children": [
+        {
+          "id": "2001",
+          "name": "Skincare"
+        },
+        {
+          "id": "2002",
+          "name": "Makeup and fragrance"
+        },
+        {
+          "id": "2003",
+          "name": "Personal care"
+        }
+      ]
+    },
+    {
+      "id": "3000",
+      "name": "Food and fresh produce",
+      "children": [
+        {
+          "id": "3001",
+          "name": "Fresh fruit and vegetables"
+        },
+        {
+          "id": "3002",
+          "name": "Snacks and nuts"
+        },
+        {
+          "id": "3003",
+          "name": "Pantry staples"
+        },
+        {
+          "id": "3004",
+          "name": "Drinks"
+        },
+        {
+          "id": "3005",
+          "name": "Seafood"
+        }
+      ]
+    },
+    {
+      "id": "4000",
+      "name": "Home and household",
+      "children": [
+        {
+          "id": "4001",
+          "name": "Cleaning"
+        },
+        {
+          "id": "4002",
+          "name": "Home textiles"
+        },
+        {
+          "id": "4003",
+          "name": "Kitchen and tableware"
+        },
+        {
+          "id": "4004",
+          "name": "Storage"
+        }
+      ]
+    },
+    {
+      "id": "5000",
+      "name": "Consumer electronics",
+      "children": [
+        {
+          "id": "5001",
+          "name": "Mobile devices"
+        },
+        {
+          "id": "5002",
+          "name": "Appliances"
+        },
+        {
+          "id": "5003",
+          "name": "Computers and office"
+        }
+      ]
+    },
+    {
+      "id": "6000",
+      "name": "Baby and family",
+      "children": [
+        {
+          "id": "6001",
+          "name": "Formula and baby food"
+        },
+        {
+          "id": "6002",
+          "name": "Baby supplies"
+        },
+        {
+          "id": "6003",
+          "name": "Toys"
+        }
+      ]
+    },
+    {
+      "id": "7000",
+      "name": "Sports and outdoors",
+      "children": [
+        {
+          "id": "7001",
+          "name": "Sportswear"
+        },
+        {
+          "id": "7002",
+          "name": "Sports equipment"
+        },
+        {
+          "id": "7003",
+          "name": "Outdoor gear"
+        }
+      ]
+    },
+    {
+      "id": "8000",
+      "name": "Jewelry and collectibles",
+      "children": [
+        {
+          "id": "8001",
+          "name": "Jewelry"
+        },
+        {
+          "id": "8002",
+          "name": "Collectibles"
+        }
+      ]
+    },
+    {
+      "id": "9000",
+      "name": "General formats",
+      "children": [
+        {
+          "id": "9001",
+          "name": "Story twist"
+        },
+        {
+          "id": "9002",
+          "name": "Batch production"
+        }
+      ]
+    }
+  ]
+}
